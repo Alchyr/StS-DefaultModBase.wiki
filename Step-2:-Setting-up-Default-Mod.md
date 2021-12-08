@@ -1,0 +1,26 @@
+At this point, you should have DefaultMod open in your IDE, but there are a bunch of errors. In this step, you'll be fixing those errors.
+
+## Dependencies
+
+For a mod to work, it needs to interact with existing code, such as Slay the Spire itself, ModTheSpire, BaseMod, and possibly others. Dependencies are how the IDE knows what you need.
+
+First, you'll need to make sure you have all of the dependencies downloaded.
+1. Make sure Slay the Spire is installed.
+2. Subscribe to ModTheSpire, BaseMod, and stslib on the Steam Workshop if you haven't already. If you don't have the game on Steam, [these instructions](https://www.reddit.com/r/slaythespire/comments/gwn9b5/how_do_i_mod_the_gog_version_of_this_game/) may be helpful. Do note that not being able to upload to the workshop will greatly limit how many people will see your mod.
+
+# Setting up your pom
+
+![](https://i.imgur.com/9LELoQG.png)
+
+Open the `pom.xml` file.
+
+The `pom.xml` file is the key to your project. It contains information such as the name, version, description, and of course, dependencies. To work, these dependencies need to point at files that exist on your system.
+
+If you are using Steam:
+
+![](https://i.imgur.com/6tqB2XY.png)
+
+Simply change this line to wherever you have your Steam games installed. If you aren't sure where this is, go to any game in your Steam Library and access its properties and browse local files.
+
+![](https://i.imgur.com/MmU8TUt.png)
+![](https://i.imgur.com/EklQ1PD.png)
