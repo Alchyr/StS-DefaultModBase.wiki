@@ -24,3 +24,19 @@ Simply change this line to wherever you have your Steam games installed. If you 
 
 ![](https://i.imgur.com/MmU8TUt.png)
 ![](https://i.imgur.com/EklQ1PD.png)
+
+Not on Steam:
+
+A bit further down in the pom.xml file is this section.
+
+![](https://i.imgur.com/hbjTnjn.png)
+
+For each individual dependency, you'll have to update the `<systemPath>` to be the full filepath of wherever they are.
+
+
+
+Once you've updated your `pom.xml`, the dependencies should no longer be red, and there will be this small popup.
+
+![](https://i.imgur.com/RgDkxYt.png)
+
+Click it, or use the keyboard shortcut.
