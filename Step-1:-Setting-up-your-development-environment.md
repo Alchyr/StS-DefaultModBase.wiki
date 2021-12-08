@@ -34,4 +34,4 @@ Choose `Open as Project`. After a brief period of importing, you should have som
 
 If so, you can move onto the next step.
 
-[Step 2: Setting up DefaultMod](https://github.com/Alchyr/StS-DefaultModBase/wiki/Step-2:-Setting-up-Default-Mod)
+[Step 2: Setting up DefaultMod](https://github.com/Alchyr/StS-DefaultModBase/wiki/Step-2:-Setting-up-DefaultMod)
