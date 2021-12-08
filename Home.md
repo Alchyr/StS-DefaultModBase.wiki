@@ -14,4 +14,5 @@ DefaultMod is an over-commented 'tutorial/start-from' mod for those wishing to m
     * PSD files for the card textures/character/energy orb/etc.
     * A github branch with a small Kotlin+Java implementation example
 
-## [Getting Started]()
+## Getting Started
+1. [Step 1: Setting up your development environment](https://github.com/Alchyr/StS-DefaultModBase/wiki/Step-1:-Setting-up-your-development-environment)
