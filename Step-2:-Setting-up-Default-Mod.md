@@ -44,3 +44,8 @@ If you've updated your `pom.xml` correctly, the dependencies should no longer be
 
 Clicking it will make your changes actually take effect.
 
+
+
+From here, you may move to the original DefaultMod tutorial, as the only the initial setup was out of date.
+
+https://github.com/Gremious/StS-DefaultModBase/wiki/Step-2:-Setting-up-the-Default-Mod-for-Packaging
