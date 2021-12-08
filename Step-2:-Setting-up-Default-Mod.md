@@ -37,9 +37,10 @@ For each individual dependency, you'll have to update the `<systemPath>` to be t
 
 ### After updating:
 
+You may also update the name of your mod/author at the top of the `pom.xml` at this time.
 If you've updated your `pom.xml` correctly, the dependencies should no longer be red, and there will be this small popup.
 
 ![](https://i.imgur.com/RgDkxYt.png)
 
-Click it, or use the keyboard shortcut. This will make your changes actually take effect.
+Clicking it will make your changes actually take effect.
 
