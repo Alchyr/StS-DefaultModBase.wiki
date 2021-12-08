@@ -8,7 +8,7 @@ As such, this tutorial will be explaining how to setup with IntelliJ.
 You can find the free community edition [here](https://www.jetbrains.com/idea/download/#section=windows).
 Installation instructions are also on that page.
 
-### Download DefaultMod
+### [Download DefaultMod](https://github.com/Alchyr/StS-DefaultModBase)
 
 ![](https://i.imgur.com/1GzkMqa.png)
 
