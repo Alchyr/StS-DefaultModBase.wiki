@@ -44,7 +44,23 @@ If you've updated your `pom.xml` correctly, the dependencies should no longer be
 
 Clicking it will make your changes actually take effect.
 
+## Setting project JDK
 
+This step is necessary so that the IDE knows what version of Java your project is supposed to be. Which in this case, is 1.8.
+
+![](https://i.imgur.com/tjbjpIz.png)
+
+Open the project structure, which can be found under the Settings button at the top right, or using the Ctrl+Alt+Shift+S shortcut.
+
+![](https://i.imgur.com/qlj646a.png)
+
+This is what you're interested in. If it says `1.8 java version "1.8.0_232"` you're good to go. If it doesn't, click the dropdown. If 1.8 is an option, choose it. Otherwise, choose `Add SDK` -> `Download JDK...`.
+
+![](https://i.imgur.com/PGELsea.png)
+
+Change the version to 1.8. Any of the vendors should work fine, as there are only minor differences between them.
+
+Once you have your project's SDK set to Java 1.8, you can click OK.
 
 From here, you may move to the original DefaultMod tutorial, as the only the initial setup was out of date.
 
