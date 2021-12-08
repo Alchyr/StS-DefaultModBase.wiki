@@ -15,4 +15,4 @@ DefaultMod is an over-commented 'tutorial/start-from' mod for those wishing to m
     * A github branch with a small Kotlin+Java implementation example
 
 ## Getting Started
-1. [Step 1: Setting up your development environment](https://github.com/Alchyr/StS-DefaultModBase/wiki/Step-1:-Setting-up-your-development-environment)
+[Step 1: Setting up your development environment](https://github.com/Alchyr/StS-DefaultModBase/wiki/Step-1:-Setting-up-your-development-environment)
