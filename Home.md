@@ -1,3 +1,5 @@
+## THIS IS AN UPDATED VERSION OF THE FIRST PARTS OF DEFAULTMOD'S TUTORIAL
+
 DefaultMod is an over-commented 'tutorial/start-from' mod for those wishing to make mods from more than a completely empty canvas, and less than a complicated, pre-existing mod with many parts. It should be used alongside other resources such as the [ModTheSpire](https://github.com/kiooeht/ModTheSpire/wiki), [BaseMod](https://github.com/daviscook477/BaseMod/wiki), and [stslib](https://github.com/kiooeht/StSLib/wiki) wikis.
 
 ***
